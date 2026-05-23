@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Personal Info System</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="sidebar">
+
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+    </div>
+
+    <h2>Sidebar</h2>
+
+    <div class="menu">
+
+      <button onclick="showPage('dashboard')">
+        Dashboard
+      </button>
+
+      <button onclick="showPage('personal')">
+        Personal Info
+      </button>
+
+      <button onclick="showPage('skills')">
+        Skills
+      </button>
+
+      <button onclick="showPage('about')">
+        About Me
+      </button>
+
+      <button onclick="showPage('contact')">
+        Contact
+      </button>
+
+    </div>
+
+  </div>
+
+  <div class="main">
+
+    <div class="header">
+      <h1>Personal Info System</h1>
+    </div>
+
+    <div class="content">
+
+      <div id="dashboard" class="page active">
+
+        <h2>Dashboard</h2>
+
+        <div class="display-box"></div>
+
+        <div class="display-box"></div>
+
+        <div class="display-box large"></div>
+
+      </div>
+
+      <div id="personal" class="page">
+
+        <h2>Personal Info</h2>
+
+        <div class="display-box"></div>
+
+        <div class="display-box"></div>
+
+        <div class="display-box"></div>
+
+        <div class="display-box"></div>
+
+        <div class="display-box"></div>
+
+      </div>
+
+      <div id="skills" class="page">
+
+        <h2>Skills</h2>
+
+        <div class="display-box"></div>
+
+        <div class="display-box"></div>
+
+        <div class="display-box"></div>
+
+        <div class="display-box"></div>
+
+      </div>
+
+      <div id="about" class="page">
+
+        <h2>About Me</h2>
+
+        <div class="about-layout">
+
+          <div class="picture-box"></div>
+
+          <div class="about-text-box"></div>
+
+        </div>
+
+      </div>
+
+      <div id="contact" class="page">
+
+        <h2>Contact</h2>
+
+        <div class="display-box"></div>
+
+        <div class="display-box"></div>
+
+        <div class="display-box large"></div>
+
+        <button class="send-btn">
+          Send Message
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
